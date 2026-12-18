@@ -1,0 +1,10 @@
+{
+  "written": "2026-12-17",
+  "items_sha256": "2c6a5518a57d57811020057f3f5a54f42dd4a75b38aea575cafae93eae452cd4",
+  "items": 40,
+  "wrong": 20,
+  "flag_at": 0.2,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "2",
+  "source": "tau2-bench orders, mistakes added by code; 0 of 40 customer messages reworded by hand, the rest the templates the checker's prompt was tuned on"
+}

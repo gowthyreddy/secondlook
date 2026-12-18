@@ -1,0 +1,53 @@
+# How held actions are routed (brief D14, D20). Money in US dollars.
+[routing]
+review_cost = 0.50          # auto-approve only if the expected loss is below this
+auto_limit = 500            # above this a person always reviews, whatever the checker says
+second_review_cost = 10     # ask a second person if what one lets through would cost more than this
+bad_rate = 0.02             # assumed share of real actions that are wrong
+audit_rate = 0.10           # share of would-be auto-approvals still sent to a person
+min_calibration = 100       # labeled examples needed before the checker can auto-approve anything
+session_budget = 40         # reviews per person between breaks; a guess until measured
+
+[settings]
+max_waiting = 100           # one agent's undecided actions; more are refused. A guess
+
+# Per tool: action = "allow" | "approve" | "block". Anything not listed here needs approval.
+#
+# For held tools:
+#   facts_tool / facts_args  read that shows the reviewer what they are approving
+#   watch                    fields that must be unchanged at execution, else "stale"
+#   require                  hard rule checked before a proposal is created
+#   done_when                how to recognise the action already happened (after a crash)
+#   amount                   where the money at risk is in the facts; without it, never auto-approved
+#   irreversible             never auto-approved
+#   checker_sees             which facts may be sent to the AI checker (all of them if left out)
+
+[tools.find_user_id_by_name_zip]
+action = "allow"
+
+[tools.get_order_details]
+action = "allow"
+
+[tools.get_user_details]
+action = "allow"
+
+[tools.cancel_pending_order]
+action = "approve"
+facts_tool = "get_order_details"
+facts_args = ["order_id"]
+watch = ["user_id", "status", "items", "payment_history"]
+require = { status = "pending" }
+done_when = { status = "cancelled" }
+amount = { list = "items", value = "price" }
+irreversible = true
+checker_sees = ["order_id", "user_id", "status", "items", "address"]
+
+[tools.return_delivered_order_items]
+action = "approve"
+facts_tool = "get_order_details"
+facts_args = ["order_id"]
+watch = ["user_id", "status", "items", "payment_history"]
+require = { status = "delivered" }
+done_when = { status = "return requested" }
+amount = { list = "items", value = "price", only = "item_ids", key = "item_id" }
+checker_sees = ["order_id", "user_id", "status", "items", "address"]

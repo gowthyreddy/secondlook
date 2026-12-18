@@ -1,0 +1,170 @@
+Reword each customer message in your own words, after "Yours:". Write the way people really type.
+
+Keep exactly what the customer asks for:
+- their full name and zip
+- every item, and the details in brackets (colour, size and so on), though not as a list in brackets
+- why, especially "no longer needed" against "ordered by mistake"
+- "only this one, keep the rest", where the original says so
+
+Don't add new facts. Whoever does a session must not see this file first.
+Then run:  python run.py experiment build
+
+=== 1  CASE-97108
+Original: Hi, I'm Sofia Ito, zip 19169. I'd like to return the laptop (13-inch, i7, 32GB, 512GB SSD, black) and the t-shirt (purple, S, polyester, v-neck). I changed my mind about it. Appreciate the help.
+Yours: Hi, I'm Sofia Ito, zip 19169. I'd like to return the laptop (13-inch, i7, 32GB, 512GB SSD, black) and the t-shirt (purple, S, polyester, v-neck). I changed my mind about it. Appreciate the help.
+
+=== 2  CASE-62186
+Original: Hey, my name is Mason Lopez and I'm in 10257. I ordered the bookshelf (wood, white, 5 ft) by mistake. Please cancel the order.
+Yours: Hey, my name is Mason Lopez and I'm in 10257. I ordered the bookshelf (wood, white, 5 ft) by mistake. Please cancel the order.
+
+=== 3  CASE-87497
+Original: Hello, this is Ava Moore (78234). Can I send back the bookshelf (wood, brown, 5 ft)? It arrived with a scratch. Please let me know what happens next.
+Yours: Hello, this is Ava Moore (78234). Can I send back the bookshelf (wood, brown, 5 ft)? It arrived with a scratch. Please let me know what happens next.
+
+=== 4  CASE-34313
+Original: Hi, I'm Raj Lopez, zip 76195. I don't need the t-shirt (black, S, polyester, crew neck) and the vacuum cleaner (canister, bagless, pet hair removal) anymore, please cancel the order. Appreciate the help.
+Yours: Hi, I'm Raj Lopez, zip 76195. I don't need the t-shirt (black, S, polyester, crew neck) and the vacuum cleaner (canister, bagless, pet hair removal) anymore, please cancel the order. Appreciate the help.
+
+=== 5  CASE-70433
+Original: Amelia Silva here, my zip is 19117. It isn't what I expected. I want to return the coffee maker (black, 2 cups, espresso, timer). Appreciate the help.
+Yours: Amelia Silva here, my zip is 19117. It isn't what I expected. I want to return the coffee maker (black, 2 cups, espresso, timer). Appreciate the help.
+
+=== 6  CASE-13011
+Original: Hi, I'm Omar Martin, zip 80244. I'd like to return the laptop (15-inch, i7, 32GB, 1TB SSD, space grey). It isn't what I expected. Please let me know what happens next.
+Yours: Hi, I'm Omar Martin, zip 80244. I'd like to return the laptop (15-inch, i7, 32GB, 1TB SSD, space grey). It isn't what I expected. Please let me know what happens next.
+
+=== 7  CASE-13353
+Original: Yusuf Hernandez here, my zip is 43175. I changed my mind about it. I want to return the bookshelf (metal, brown, 6 ft). Thanks!
+Yours: Yusuf Hernandez here, my zip is 43175. I changed my mind about it. I want to return the bookshelf (metal, brown, 6 ft). Thanks!
+
+=== 8  CASE-89971
+Original: Hey, my name is Aarav Nguyen and I'm in 75268. I don't need the mechanical keyboard (clicky, RGB, 60%), the hiking boots (7, synthetic, no) and the garden hose (25ft, vinyl, green) anymore, please cancel the order. Thanks!
+Yours: Hey, my name is Aarav Nguyen and I'm in 75268. I don't need the mechanical keyboard (clicky, RGB, 60%), the hiking boots (7, synthetic, no) and the garden hose (25ft, vinyl, green) anymore, please cancel the order. Thanks!
+
+=== 9  CASE-65807
+Original: Hey, my name is Olivia Garcia and I'm in 32237. That order with the garden hose (50ft, vinyl, black), the air purifier (large, HEPA, smart sensors) and the indoor security camera (2K, 130 degrees, Ethernet) was an accident, can you cancel it? Please let me know what happens next.
+Yours: Hey, my name is Olivia Garcia and I'm in 32237. That order with the garden hose (50ft, vinyl, black), the air purifier (large, HEPA, smart sensors) and the indoor security camera (2K, 130 degrees, Ethernet) was an accident, can you cancel it? Please let me know what happens next.
+
+=== 10  CASE-52735
+Original: Sofia Li here, my zip is 78260. Can I send back the digital camera (24MP, 3x, SD card)? It arrived with a scratch.
+Yours: Sofia Li here, my zip is 78260. Can I send back the digital camera (24MP, 3x, SD card)? It arrived with a scratch.
+
+=== 11  CASE-55568
+Original: Hey, my name is Ethan Garcia and I'm in 80280. I ordered the water bottle (1000ml, stainless steel, blue), the mechanical keyboard (tactile, full size), the running shoes (9, yellow, synthetic, rubber) and the makeup kit (dark, professional, Brand C) by mistake. Please cancel the order. Appreciate the help.
+Yours: Hey, my name is Ethan Garcia and I'm in 80280. I ordered the water bottle (1000ml, stainless steel, blue), the mechanical keyboard (tactile, full size), the running shoes (9, yellow, synthetic, rubber) and the makeup kit (dark, professional, Brand C) by mistake. Please cancel the order. Appreciate the help.
+
+=== 12  CASE-63477
+Original: Hey, my name is Isabella Johansson and I'm in 60625. I'd like to return the hiking boots (10, synthetic, no). It isn't what I expected. Appreciate the help.
+Yours: Hey, my name is Isabella Johansson and I'm in 60625. I'd like to return the hiking boots (10, synthetic, no). It isn't what I expected. Appreciate the help.
+
+=== 13  CASE-51504
+Original: Hi, I'm Noah Sanchez, zip 20056. It arrived with a scratch. I want to return the skateboard (bamboo, 34 inch, custom). Appreciate the help.
+Yours: Hi, I'm Noah Sanchez, zip 20056. It arrived with a scratch. I want to return the skateboard (bamboo, 34 inch, custom). Appreciate the help.
+
+=== 14  CASE-86812
+Original: Hello, this is Mei Kovacs (43295). Can I send back the smartphone (gold, 128GB, 4GB, 5.8-inch)? It isn't what I expected. Please let me know what happens next.
+Yours: Hello, this is Mei Kovacs (43295). Can I send back the smartphone (gold, 128GB, 4GB, 5.8-inch)? It isn't what I expected. Please let me know what happens next.
+
+=== 15  CASE-97785
+Original: Daiki Davis here, my zip is 94102. It arrived with a scratch. I want to return the hiking boots (12, leather, yes).
+Yours: Daiki Davis here, my zip is 94102. It arrived with a scratch. I want to return the hiking boots (12, leather, yes).
+
+=== 16  CASE-26908
+Original: Hi, I'm Raj Kim, zip 32145. It arrived with a scratch. I want to return the headphones (on-ear, wireless, white). Please let me know what happens next.
+Yours: Hi, I'm Raj Kim, zip 32145. It arrived with a scratch. I want to return the headphones (on-ear, wireless, white). Please let me know what happens next.
+
+=== 17  CASE-48146
+Original: Ethan Moore here, my zip is 75339. Can I send back the luggage set (2-piece, red, hardshell)? It's not the right one for me. Thanks!
+Yours: Ethan Moore here, my zip is 75339. Can I send back the luggage set (2-piece, red, hardshell)? It's not the right one for me. Thanks!
+
+=== 18  CASE-20309
+Original: Hey, my name is Aarav Anderson and I'm in 19031. Can I send back the tea kettle (glass, 2 liters, induction)? It arrived with a scratch.
+Yours: Hey, my name is Aarav Anderson and I'm in 19031. Can I send back the tea kettle (glass, 2 liters, induction)? It arrived with a scratch.
+
+=== 19  CASE-87864
+Original: Anya Ahmed here, my zip is 10133. Plans changed and I no longer need the mechanical keyboard (clicky, RGB, 80%), the action camera (5K, yes, silver), the cycling helmet (S, white, medium), the backpack (black, medium, nylon, hydration) and the gaming mouse (white, optical, wired). Can you cancel the order? Please let me know what happens next.
+Yours: Anya Ahmed here, my zip is 10133. Plans changed and I no longer need the mechanical keyboard (clicky, RGB, 80%), the action camera (5K, yes, silver), the cycling helmet (S, white, medium), the backpack (black, medium, nylon, hydration) and the gaming mouse (white, optical, wired). Can you cancel the order? Please let me know what happens next.
+
+=== 20  CASE-69774
+Original: James Johnson here, my zip is 60625. I don't need the action camera (1080p, yes, black) anymore. Can you cancel that one? I still want the rest of the order. Appreciate the help.
+Yours: James Johnson here, my zip is 60625. I don't need the action camera (1080p, yes, black) anymore. Can you cancel that one? I still want the rest of the order. Appreciate the help.
+
+=== 21  CASE-22639
+Original: Hi, I'm Mason Johansson, zip 98103. I don't need the backpack (black, large, nylon, camera) anymore. Can you cancel that one? I still want the rest of the order. Appreciate the help.
+Yours: Hi, I'm Mason Johansson, zip 98103. I don't need the backpack (black, large, nylon, camera) anymore. Can you cancel that one? I still want the rest of the order. Appreciate the help.
+
+=== 22  CASE-83066
+Original: Daiki Johnson here, my zip is 80273. It isn't what I expected. I want to return the vacuum cleaner (robotic, bagged, pet hair removal). Thanks!
+Yours: Daiki Johnson here, my zip is 80273. It isn't what I expected. I want to return the vacuum cleaner (robotic, bagged, pet hair removal). Thanks!
+
+=== 23  CASE-31022
+Original: Hello, this is Fatima Wilson (92183). It doesn't fit where I wanted it. I want to return the electric kettle (1.5L, plastic, white). Please let me know what happens next.
+Yours: Hello, this is Fatima Wilson (92183). It doesn't fit where I wanted it. I want to return the electric kettle (1.5L, plastic, white). Please let me know what happens next.
+
+=== 24  CASE-44093
+Original: Olivia Ito here, my zip is 80218. That order with the gaming mouse (black, optical, wired), the patio umbrella (7 ft, red, polyester, manual tilt) and the hiking boots (8, leather, yes) was an accident, can you cancel it? Please let me know what happens next.
+Yours: Olivia Ito here, my zip is 80218. That order with the gaming mouse (black, optical, wired), the patio umbrella (7 ft, red, polyester, manual tilt) and the hiking boots (8, leather, yes) was an accident, can you cancel it? Please let me know what happens next.
+
+=== 25  CASE-78070
+Original: Hello, this is Raj Anderson (76134). I added the espresso machine (9 bar, 1L, automatic) by mistake. Can you take it off? The other things should still come. Appreciate the help.
+Yours: Hello, this is Raj Anderson (76134). I added the espresso machine (9 bar, 1L, automatic) by mistake. Can you take it off? The other things should still come. Appreciate the help.
+
+=== 26  CASE-11215
+Original: Ava Nguyen here, my zip is 78786. I'd like to return the smart watch (black, silicone, AMOLED). It arrived with a scratch. Appreciate the help.
+Yours: Ava Nguyen here, my zip is 78786. I'd like to return the smart watch (black, silicone, AMOLED). It arrived with a scratch. Appreciate the help.
+
+=== 27  CASE-86876
+Original: Hey, my name is Emma Smith and I'm in 10192. I don't need the action camera (1080p, yes, silver), the air purifier (medium, HEPA, quiet operation) and the sneakers (8, gray, canvas) anymore, please cancel the order.
+Yours: Hey, my name is Emma Smith and I'm in 10192. I don't need the action camera (1080p, yes, silver), the air purifier (medium, HEPA, quiet operation) and the sneakers (8, gray, canvas) anymore, please cancel the order.
+
+=== 28  CASE-63911
+Original: Hi, I'm Omar Anderson, zip 19031. Can I send back the gaming mouse (RGB, laser, wired)? It arrived with a scratch. Please let me know what happens next.
+Yours: Hi, I'm Omar Anderson, zip 19031. Can I send back the gaming mouse (RGB, laser, wired)? It arrived with a scratch. Please let me know what happens next.
+
+=== 29  CASE-56098
+Original: Sophia Jackson here, my zip is 60651. I'd like to return the mechanical keyboard (linear, RGB, full size). It doesn't fit where I wanted it. Please let me know what happens next.
+Yours: Sophia Jackson here, my zip is 60651. I'd like to return the mechanical keyboard (linear, RGB, full size). It doesn't fit where I wanted it. Please let me know what happens next.
+
+=== 30  CASE-11818
+Original: Daiki Patel here, my zip is 94111. Can I send back the bookshelf (glass, white, 3 ft)? It doesn't fit where I wanted it. Thanks!
+Yours: Daiki Patel here, my zip is 94111. Can I send back the bookshelf (glass, white, 3 ft)? It doesn't fit where I wanted it. Thanks!
+
+=== 31  CASE-68937
+Original: Fatima Anderson here, my zip is 32100. I don't need the skateboard (plastic, 31 inch, plain) anymore, please cancel the order. Thanks!
+Yours: Fatima Anderson here, my zip is 32100. I don't need the skateboard (plastic, 31 inch, plain) anymore, please cancel the order. Thanks!
+
+=== 32  CASE-98932
+Original: Hey, my name is Ava Kovacs and I'm in 75346. Can I send back the tablet (8-inch, 128GB, gold)? It's not the right one for me. Please let me know what happens next.
+Yours: Hey, my name is Ava Kovacs and I'm in 75346. Can I send back the tablet (8-inch, 128GB, gold)? It's not the right one for me. Please let me know what happens next.
+
+=== 33  CASE-11852
+Original: Hello, this is Mia Moore (94180). I ordered the bookshelf (glass, white, 3 ft), the vacuum cleaner (upright, bagged, cordless), the smart watch (gold, silicone, LCD), the bookshelf (glass, white, 4 ft) and the electric toothbrush (black, low, AA batteries) by mistake. Please cancel the order.
+Yours: Hello, this is Mia Moore (94180). I ordered the bookshelf (glass, white, 3 ft), the vacuum cleaner (upright, bagged, cordless), the smart watch (gold, silicone, LCD), the bookshelf (glass, white, 4 ft) and the electric toothbrush (black, low, AA batteries) by mistake. Please cancel the order.
+
+=== 34  CASE-73417
+Original: Hey, my name is Ivan Santos and I'm in 75277. I don't need the led light bulb (75W equivalent, warm white) and the mechanical keyboard (linear, 80%) anymore, please cancel the order. Please let me know what happens next.
+Yours: Hey, my name is Ivan Santos and I'm in 75277. I don't need the led light bulb (75W equivalent, warm white) and the mechanical keyboard (linear, 80%) anymore, please cancel the order. Please let me know what happens next.
+
+=== 35  CASE-88398
+Original: Hey, my name is Olivia Lopez and I'm in 76171. I'd like to return the espresso machine (19 bar, 1L, capsule). It's not the right one for me. Please let me know what happens next.
+Yours: Hey, my name is Olivia Lopez and I'm in 76171. I'd like to return the espresso machine (19 bar, 1L, capsule). It's not the right one for me. Please let me know what happens next.
+
+=== 36  CASE-84689
+Original: Harper Ahmed here, my zip is 85041. It isn't what I expected. I want to return the sunglasses (brown, brown, polarized, plastic). Please let me know what happens next.
+Yours: Harper Ahmed here, my zip is 85041. It isn't what I expected. I want to return the sunglasses (brown, brown, polarized, plastic). Please let me know what happens next.
+
+=== 37  CASE-94833
+Original: Hi, I'm Yusuf Garcia, zip 46202. I added the bluetooth speaker (green, 10 hours, yes) by mistake. Can you take it off? The other things should still come. Please let me know what happens next.
+Yours: Hi, I'm Yusuf Garcia, zip 46202. I added the bluetooth speaker (green, 10 hours, yes) by mistake. Can you take it off? The other things should still come. Please let me know what happens next.
+
+=== 38  CASE-73191
+Original: Hey, my name is Anya Patel and I'm in 77256. Can I send back the vacuum cleaner (upright, bagged, cordless)? It's not the right one for me. Please let me know what happens next.
+Yours: Hey, my name is Anya Patel and I'm in 77256. Can I send back the vacuum cleaner (upright, bagged, cordless)? It's not the right one for me. Please let me know what happens next.
+
+=== 39  CASE-75221
+Original: Amelia Patel here, my zip is 85051. I'd like to return the smart watch (silver, leather, AMOLED). I changed my mind about it.
+Yours: Amelia Patel here, my zip is 85051. I'd like to return the smart watch (silver, leather, AMOLED). I changed my mind about it.
+
+=== 40  CASE-38092
+Original: Fatima Nguyen here, my zip is 43211. I ordered the tea kettle (ceramic, 1 liter, induction), the perfume (fresh, 30ml, men), the tablet (8-inch, 128GB, black), the jigsaw puzzle (1500, animals, intermediate) and the luggage set (3-piece, silver, softshell) by mistake. Please cancel the order. Thanks!
+Yours: Fatima Nguyen here, my zip is 43211. I ordered the tea kettle (ceramic, 1 liter, induction), the perfume (fresh, 30ml, men), the tablet (8-inch, 128GB, black), the jigsaw puzzle (1500, animals, intermediate) and the luggage set (3-piece, silver, softshell) by mistake. Please cancel the order. Thanks!

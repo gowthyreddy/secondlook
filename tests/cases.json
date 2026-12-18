@@ -1,0 +1,14 @@
+{
+  "CASE-1": {
+    "customer_name": "Mei Gonzalez",
+    "message": "Hi, I'm Mei Gonzalez, zip 95170. The pet bed from order #W7303089 is too big for my dog. I'd like to return just the pet bed and keep the backpack. Refund to my card please."
+  },
+  "CASE-2": {
+    "customer_name": "Harper Thomas",
+    "message": "This is Harper Thomas, zip 90891. I ordered #W7425646 by mistake, please cancel the whole thing."
+  },
+  "CASE-3": {
+    "customer_name": "Sophia Patel",
+    "message": "Sophia Patel here, 76169. The earbuds in #W2923184 die after an hour. Can I send the earbuds back? The laptop is great."
+  }
+}

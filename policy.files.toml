@@ -1,0 +1,39 @@
+# A second, unrelated server: the official MCP filesystem server, limited to the sandbox/ folder.
+#   npm install --prefix servers --ignore-scripts @modelcontextprotocol/server-filesystem@2.4.3
+#   $env:SECONDLOOK_POLICY = "policy.files.toml"; .venv\Scripts\python run.py
+[upstream]
+command = ["node", "servers/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js", "sandbox"]
+
+[settings]
+case_required = false   # there is no customer behind a file change
+
+# Reads pass through. Everything else, including writes, needs approval.
+[tools.read_file]
+action = "allow"
+
+[tools.read_text_file]
+action = "allow"
+
+[tools.read_media_file]
+action = "allow"
+
+[tools.read_multiple_files]
+action = "allow"
+
+[tools.list_directory]
+action = "allow"
+
+[tools.list_directory_with_sizes]
+action = "allow"
+
+[tools.directory_tree]
+action = "allow"
+
+[tools.search_files]
+action = "allow"
+
+[tools.get_file_info]
+action = "allow"
+
+[tools.list_allowed_directories]
+action = "allow"
