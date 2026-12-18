@@ -47,6 +47,9 @@ Small numbers: **one tester, 40 fixed actions, 20 of them wrong.** Ranges are 95
   customer said (person 1 of 4, checker 0 of 4). Together they stopped no more than the person alone.
 - The checker's figures are flattering: its prompt was tuned on the same template wording as this set.
 - One tester cannot rank a person against the checker, or show whether people tire over a session.
+- Three people took part in total, in three different exercises: the author labeled 40 test items (85% agreement
+  with the planted answers, Cohen's kappa 0.70), one friend did a practice run, and a second friend was the
+  tester in the experiment above. None is a trained reviewer.
 
 ## How it works
 

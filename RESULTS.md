@@ -2,6 +2,10 @@
 
 Final status, 18 December 2026. Small numbers throughout: the comparison experiment had one tester and 40 items.
 
+Three people took part in total, in three different exercises: the author labeled 40 test items, one friend did
+a practice run on randomly picked items, and a second friend was the tester on the fixed set. None is a trained
+reviewer.
+
 ## Summary
 
 - **Holding:** no held action ran without an approval in any of the 46 automated tests, which cover a double
