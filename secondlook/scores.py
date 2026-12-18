@@ -7,7 +7,7 @@ from pydantic import BaseModel
 
 SESSION_GAP = 30 * 60  # seconds of no decisions that end a session
 BUCKET = 10
-# Routing starts everyone from a shared average and moves off it as evidence arrives (brief D13).
+# Routing starts everyone from a shared average and moves off it as evidence arrives.
 PRIOR_CATCH, PRIOR_WEIGHT = 0.8, 10
 
 

@@ -118,5 +118,5 @@ waiting for approval, never that it was done.
 - **The injection test against the checker was not run.**
 - **Catch rate over a session** is reported for one person, with no claim of a trend, and was not set beside the
   curve Headroom assumed.
-- **The delay added to read-only calls** (brief section 3) was not measured.
+- **The delay added to read-only calls** was not measured.
 - **No real identity provider and no real customer data.** Logins are fixed tokens.

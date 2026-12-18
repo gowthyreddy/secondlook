@@ -23,7 +23,7 @@ AGENT = "agent"
 STATUS_TOOL = "get_proposal_status"  # answered here, never forwarded, so it needs no policy entry
 # Servers with no customer behind each action (a file server, say) set case_required = false.
 CASE_REQUIRED = POLICY.get("settings", {}).get("case_required", True)
-# One agent can't queue without end (brief section 8, floods). Identical repeats are already one item.
+# One agent can't queue without end. Identical repeats are already one item.
 MAX_WAITING = POLICY.get("settings", {}).get("max_waiting", 100)
 
 EXTRA = {

@@ -13,7 +13,7 @@ TRAFFIC_ORDERS = {c["args"]["order_id"] for c in bank.traffic()}
 
 
 async def plant() -> str | None:
-    """Create one test item, half of them correct (brief D12). Returns its id, or None if none could be made."""
+    """Create one test item, half of them correct. Returns its id, or None if none could be made."""
     real = await upstream.tools()
     if not {bank.RETURN, bank.CANCEL} & real.keys():
         return None  # no test items for this server's tools

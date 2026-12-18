@@ -117,7 +117,7 @@ def test_careful_answers_score_well_and_team_totals_add_up(running):
     assert s.api("GET", "/api/scores", token="alice-token").json()["mine"]["decided"] == 0
 
 
-def test_range_matches_the_brief():
+def test_range_for_16_of_20():
     r = scores.wilson(16, 20)  # "16 out of 20 could mean anything from about 58% to 92%"
     assert (round(r.low, 2), round(r.high, 2)) == (0.58, 0.92)
 

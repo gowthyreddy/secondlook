@@ -1,4 +1,4 @@
-# How held actions are routed (brief D14, D20). Money in US dollars.
+# How held actions are routed. Money in US dollars.
 [routing]
 review_cost = 0.50          # auto-approve only if the expected loss is below this
 auto_limit = 500            # above this a person always reviews, whatever the checker says

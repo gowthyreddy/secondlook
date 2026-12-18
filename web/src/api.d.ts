@@ -104,7 +104,7 @@ export interface paths {
         };
         /**
          * Get Scores
-         * @description Your own figures and team totals. No ranking of people (brief section 9).
+         * @description Your own figures and team totals. No ranking of people.
          */
         get: operations["get_scores_api_scores_get"];
         put?: never;

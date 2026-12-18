@@ -26,7 +26,7 @@ if len({*REVIEWERS.values(), os.environ["SECONDLOOK_AGENT_TOKEN"]}) != len(REVIE
     raise RuntimeError("The agent and each reviewer need their own token")
 # Share of items a reviewer is shown that are planted. Practitioner advice is 0.01 to 0.02.
 TEST_RATE = float(os.environ.get("SECONDLOOK_TEST_RATE", 0.02))
-# A tester's session in the experiment: the fixed set, no budget and no feedback (brief section 13).
+# A tester's session in the experiment: the fixed set, no budget and no feedback.
 EXPERIMENT = os.environ.get("SECONDLOOK_EXPERIMENT") == "1"
 
 
@@ -98,7 +98,7 @@ class Resolution(BaseModel):
     reason: str
 
 
-# Fixed per-person tokens are a Stage 1 stand-in for a real identity provider (brief D16).
+# Fixed per-person tokens are a Stage 1 stand-in for a real identity provider.
 def reviewer(authorization: str = Header("")) -> str:
     for name, token in REVIEWERS.items():
         if secrets.compare_digest(authorization.encode(), f"Bearer {token}".encode()):
@@ -142,7 +142,7 @@ async def next_item(who: str = Depends(reviewer)) -> Proposal | None:
             db.show(pid, who)
             row = db.assigned(who)
         return view(row) if row else None
-    # Out of budget means items wait. They are never approved to clear the queue (brief D20).
+    # Out of budget means items wait. They are never approved to clear the queue.
     left = router.BUDGET - db.session_count(who, scores.SESSION_GAP)
     if row is None and left > 0 and (real := db.next_pending(who, left)):
         started = time.monotonic()
@@ -210,7 +210,7 @@ def history(status: str | None = None, who: str = Depends(reviewer)) -> list[Pro
 
 @app.get("/api/scores")
 def get_scores(who: str = Depends(reviewer)) -> scores.Scores:
-    """Your own figures and team totals. No ranking of people (brief section 9)."""
+    """Your own figures and team totals. No ranking of people."""
     return scores.scores([] if EXPERIMENT else db.decisions(), who)
 
 

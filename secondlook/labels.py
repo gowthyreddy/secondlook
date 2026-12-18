@@ -1,4 +1,4 @@
-"""A second person labels a sample of test items (brief D11).
+"""A second person labels a sample of test items.
 
     python -m secondlook.labels export [count]   writes labeling/sample.csv; send them that file only
     python -m secondlook.labels label            fill in the sheet one item at a time (or use a spreadsheet)

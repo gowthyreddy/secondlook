@@ -1,4 +1,4 @@
-"""Decides who needs to see each proposal, by expected cost, and records why (brief D14, D20)."""
+"""Decides who needs to see each proposal, by expected cost, and records why."""
 
 import asyncio
 import json

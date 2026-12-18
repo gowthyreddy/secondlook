@@ -1,7 +1,7 @@
 """Builds cases for the retail demo from tau2-bench orders: correct ones, and ones with one planted mistake.
 
 Ordinary traffic and test items come from the same templates, so wording never tells them apart.
-This is the per-tool work a new server needs before its actions can be tested (brief D10).
+This is the per-tool work a new server needs before its actions can be tested.
 Mistakes here are ones a rule can't catch from structured fields (D11).
 """
 

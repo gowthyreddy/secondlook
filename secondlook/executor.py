@@ -67,7 +67,7 @@ async def reconcile(row) -> None:
 
 
 async def run(interval: float) -> None:
-    # One app instance (brief D5), so anything still 'executing' at startup was interrupted.
+    # One app instance, so anything still 'executing' at startup was interrupted.
     for row in db.rows("executing"):
         db.move(row["id"], "executing", "outcome_unknown", ACTOR, "app stopped during execution")
     while True:

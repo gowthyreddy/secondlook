@@ -1,4 +1,4 @@
-"""The comparison experiment (brief section 13): rules, a person, the checker and both, on one fixed set.
+"""The comparison experiment: rules, a person, the checker and both, on one fixed set.
 
     python run.py experiment draft     pick the cases and make messages.txt, to reword their messages in
     python run.py experiment build     freeze the set and write down the flag line, once
@@ -99,7 +99,7 @@ def problems(item: dict, text: str) -> tuple[list[str], list[str]]:
 
 def build(anyway: bool = False) -> None:
     """ponytail: the mistakes still come from the generator the checker's prompt was tuned on; only the
-    wording is new. ABCD chats can't carry these mistakes (brief D19)."""
+    wording is new. ABCD chats can't carry these mistakes."""
     if (DIR / "items.json").exists():
         sys.exit("The set already exists. A fixed set is not rebuilt once anyone may have seen it.")
     if not (DIR / "draft.json").exists() or not (DIR / "messages.txt").exists():

@@ -16,7 +16,7 @@ import httpx2
 log = logging.getLogger("secondlook")
 ROOT = Path(__file__).resolve().parent.parent
 
-MODEL = os.environ.get("SECONDLOOK_MODEL", "gpt-5.4-mini-2026-03-17")  # a dated version (brief D15)
+MODEL = os.environ.get("SECONDLOOK_MODEL", "gpt-5.4-mini-2026-03-17")  # a dated version
 PRICES = {"gpt-5.4-mini-2026-03-17": (0.75, 4.50), "gpt-6-luna": (0.10, 0.50)}  # USD per 1M in/out, Dec 2026
 BASE_URL = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1")
 SAVED_PATH = Path(os.environ.get("SECONDLOOK_CHECKS", ROOT / "checks.json"))
@@ -70,7 +70,7 @@ async def write_reason(message: str, order_id: str, status: str) -> str:
 
 
 def payload(rule: dict, tool: str, args: dict, reason: str, case: dict | None, facts: dict | None) -> dict:
-    """Only what the check needs leaves the machine (brief section 8)."""
+    """Only what the check needs leaves the machine."""
     if facts is not None and "checker_sees" in rule:
         facts = {k: facts.get(k) for k in rule["checker_sees"]}
     return {"tool": tool, "arguments": args, "agent_reason": reason, "record": facts,
